@@ -1,0 +1,1 @@
+bu dosyalar sonucunda bir resmin gammma kontrast parlaklık eşikleme negatiflik değerlerini değiştirerek resimin orjinalinde gözükmeyen çantayı bulmaya çalıştık gammma kontrast parlaklık eşikleme negatiflikbu değerleri değiştirdiğimizde kiimi zaman daha beyaza yakın kimi zaman ise siyaha yakın bir görüntü oluştu 
